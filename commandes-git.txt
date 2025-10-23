@@ -1,0 +1,2 @@
+cloner un depository = git-clone 
+commandes pour push = git push, git add, git commit
