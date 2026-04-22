@@ -10,6 +10,6 @@ $(document).ready(function() {
     $('#hide').click(function() {
         // On cache l'élément qui a l'id 'citation'
         $('#citation').hide();
-    });
+    });Rename-Item jour3 jour03
 
 });
